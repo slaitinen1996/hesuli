@@ -49,7 +49,7 @@ def fetch_key_info(ticker):
             "marketCap": info.get("marketCap"),
             #"trailingPE": info.get("trailingPE"),
             "forwardPE": info.get("forwardPE"),
-            "dividendYield": info.get("dividendYield"),
+            "dividendYield": info.get("dividendYield")/100,
             #"fiftyTwoWeekHigh": info.get("fiftyTwoWeekHigh"),
             #"fiftyTwoWeekLow": info.get("fiftyTwoWeekLow"),
             "profitMargins": info.get("profitMargins"),
